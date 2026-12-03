@@ -57,6 +57,11 @@
       "action": "OPEN",
       "type": ["io.cozy.calendar.events"],
       "href": "/intents"
+    },
+    {
+      "action": "PICK",
+      "type": ["io.cozy.calendar.events"],
+      "href": "/intents"
     }
   ]
 }
